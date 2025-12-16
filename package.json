@@ -1,0 +1,57 @@
+{
+  "name": "cupidon-extract",
+  "version": "1.0.0",
+  "description": "CUPIDON - Complete Unified Pixel Information Digital Observation Network. Exhaustive website information extraction engine.",
+  "main": "cupidon-extract.js",
+  "bin": {
+    "cupidon-extract": "cupidon-extract.js",
+    "cupidon": "cupidon-extract.js"
+  },
+  "scripts": {
+    "start": "node cupidon-extract.js",
+    "test": "jest",
+    "lint": "eslint .",
+    "docs": "jsdoc -c jsdoc.json",
+    "example": "node examples/basic.js"
+  },
+  "keywords": [
+    "extraction",
+    "web-scraping",
+    "design-system",
+    "content-analysis",
+    "component-extraction",
+    "puppeteer",
+    "data-mining"
+  ],
+  "author": "CUPIDON Team",
+  "license": "MIT",
+  "dependencies": {
+    "puppeteer": "^21.0.0",
+    "chalk": "^5.3.0",
+    "commander": "^11.0.0",
+    "sqlite3": "^5.1.6",
+    "express": "^4.18.0",
+    "lunr": "^2.3.9",
+    "sharp": "^0.32.0",
+    "jsdom": "^22.1.0"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0",
+    "eslint": "^8.0.0",
+    "jsdoc": "^4.0.0",
+    "@types/node": "^20.0.0",
+    "prettier": "^3.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-org/cupidon.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-org/cupidon/issues"
+  },
+  "homepage": "https://github.com/your-org/cupidon#readme",
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=7.0.0"
+  }
+}
